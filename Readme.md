@@ -1,1 +1,0 @@
-#this is a project for public comments, sentiment analysis
